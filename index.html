@@ -1,212 +1,423 @@
 <!doctype html>
-<html lang="en" data-motion="on">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>stuff void.hl built</title>
-<meta name="description" content="eleven things built and shipped by void.hl (@voidHL): games, sites, hackathon tools and apps, june to december 2026.">
-<meta name="theme-color" content="#0a0907">
-<meta property="og:title" content="stuff void.hl built">
-<meta property="og:description" content="games, sites, hackathon tools and apps. june to december 2026.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Void.hl — trader, KOL, builder</title>
+<meta name="description" content="Void.hl: trades HYPE long and short on Hyperliquid, markets for Perp City, and builds weekend projects. DM on X.">
+<meta name="theme-color" content="#060608">
+<meta property="og:title" content="Void.hl — trader, KOL, builder">
+<meta property="og:description" content="Trades HYPE on Hyperliquid. Growing Perp City. Ships weekend builds.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://maximusdigitals.github.io/portfolio/">
+<meta property="og:image" content="https://maximusdigitals.github.io/portfolio/assets/pfp.jpg">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="assets/pfp.jpg">
-<link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
-<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=1796557500">
+<script>document.documentElement.className="js"</script>
 </head>
 <body>
-<a class="skip" href="#work">skip to the work</a>
+<a class="skip" href="#top">skip to content</a>
+<div class="curtain" id="curtain" aria-hidden="true"><span class="curtain-t mono">void.hl</span><i></i></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="cur" id="cur" aria-hidden="true"><i class="cur-dot"></i><i class="cur-ring"></i></div>
+
 <header class="bar">
-  <a class="id mono" href="#top" aria-label="void.hl, top of page"><img src="assets/pfp.jpg" alt="" width="34" height="34"><span>void.hl</span></a>
-  <nav class="mono" aria-label="sections"><a href="#work">work</a><a href="#cooking">cooking</a><a href="#elsewhere">find me</a></nav>
+  <a class="id" href="#top" aria-label="Void.hl, back to top"><img src="assets/pfp.jpg" alt="" width="36" height="36"><span class="mono">void.hl</span></a>
+  <nav class="nav" aria-label="sections">
+    <a href="#trader" class="mono">trader</a><a href="#kol" class="mono">kol</a><a href="#builder" class="mono">builder</a><a href="#identity" class="mono">onchain</a>
+  </nav>
+  <a class="dm mag mono" href="https://x.com/messages/compose?recipient_id=1482944742887460866" target="_blank" rel="noopener">dm me on x <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a>
 </header>
-<nav class="rail mono" aria-label="projects"><a href="#ajo" aria-label="Ajo">01</a><a href="#sakiyomi-perps" aria-label="Sakiyomi Perps">02</a><a href="#stocksplit" aria-label="StockSplit">03</a><a href="#lineage" aria-label="Lineage">04</a><a href="#holdpad" aria-label="Holdpad">05</a><a href="#apogee" aria-label="Apogee">06</a><a href="#brightwater-zoo" aria-label="Brightwater Zoo">07</a><a href="#marlowe" aria-label="Marlowe">08</a><a href="#the-test" aria-label="The Test">09</a><a href="#ratemypfp" aria-label="ratemypfp">10</a><a href="#rug-or-hug" aria-label="Rug or Hug">11</a></nav>
+<nav class="dock" aria-label="sections (mobile)">
+  <a href="#top" class="mono">top</a><a href="#trader" class="mono">trader</a><a href="#kol" class="mono">kol</a><a href="#builder" class="mono">builder</a><a href="#contact" class="mono">dm</a>
+</nav>
+
 <main id="top">
-<section class="hero">
-  <div class="pfp" data-enter style="--d:.5s"><img src="assets/pfp.jpg" alt="void.hl: spiky blond chibi with gold earrings in a black and gold jacket" width="400" height="400"></div>
-  <div class="wrap hero-grid">
-    <h1 data-enter><span>stuff</span><span class="l2">void.hl</span><span><em>built</em></span></h1>
-    <p class="sub" data-enter style="--d:.25s">everything i've actually made, not the stuff i just talked about. mostly small sites and games i <b>vibecoded</b>, plus a couple of hackathon entries. some i posted, the rest i just pushed to github.</p>
-    <div class="handles" data-enter style="--d:.35s">
-      <a class="pill" href="https://x.com/voidHL" target="_blank" rel="noopener"><svg viewBox="0 0 14 14" fill="currentColor"><path d="M10.6 1h2L8.3 5.8 13.3 13h-3.9L6.3 8.5 2.7 13h-2l4.6-5.2L.5 1h4l2.8 4.1L10.6 1zm-.7 10.9h1.1L4 2.1H2.8l7.1 9.8z"/></svg> @voidHL</a>
-      <a class="pill" href="https://github.com/Maximusdigitals" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 0 0-2.5 15.6c.4.1.5-.2.5-.4v-1.4c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.2 1.9.9 2.3.7.1-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.1-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8a7.500 7.500 0 0 1 4 0c1.500-1 2.200-.8 2.200-.8.4 1.100.2 1.900.1 2.100.5.6.8 1.300.8 2.100 0 3.100-1.900 3.800-3.600 4 .3.3.5.8.5 1.500v2.200c0 .2.1.5.6.4A8 8 0 0 0 8 0z"/></svg> Maximusdigitals</a>
+<!-- HERO: sticky 3D scene driven by scroll -->
+<section class="hero-track" id="heroTrack">
+  <div class="hero-stick">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero-fallback" aria-hidden="true"><img src="assets/pfp.jpg" alt="" width="360" height="360"></div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="hero-ui">
+      <p class="hero-kick mono" data-r><span class="scr" data-text="aka void.els · voidhl.ai">aka void.els · voidhl.ai</span></p>
+      <h1 class="hero-title" aria-label="Void.hl"><span class="hero-t1" data-r>VOID</span><span class="hero-t2" data-r style="--d:.08s">.hl</span></h1>
+      <p class="hero-roles" data-r style="--d:.16s"><span class="role r1 on">trader</span><span class="sl">/</span><span class="role r2">KOL</span><span class="sl">/</span><span class="role r3">builder</span></p>
+      <div class="chapters" id="chapters">
+        <div class="chap on" data-c="0"><span class="mono">01 · trader</span><p>Trades HYPE on Hyperliquid, long and short. Memecoin plays on the side.</p></div>
+        <div class="chap" data-c="1"><span class="mono">02 · kol</span><p>Intern and marketing consultant at Perp City. Promo partnerships with five teams.</p></div>
+        <div class="chap" data-c="2"><span class="mono">03 · builder</span><p>Ships weekend builds: games, tools and 3D sites. 11 builds and counting.</p></div>
+      </div>
+      <div class="hero-cta" data-r style="--d:.3s">
+        <a class="btn big mag" href="https://x.com/messages/compose?recipient_id=1482944742887460866" target="_blank" rel="noopener">dm me on x <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a>
+        <a class="lnk mag" href="https://x.com/voidHL" target="_blank" rel="noopener">@voidHL <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a>
+        <a class="lnk mag" href="https://github.com/Maximusdigitals" target="_blank" rel="noopener">github <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a>
+      </div>
+      <div class="scrollhint mono" aria-hidden="true"><i></i>scroll</div>
     </div>
   </div>
-  <span class="side mono">portfolio · jun to dec 2026</span>
 </section>
 
-<section class="numbers" aria-label="by the numbers">
-  <div class="wrap stats">
-    <div class="num" data-r><b>11</b><span class="mono">projects shipped</span></div>
-    <div class="num" data-r style="--d:.08s"><b>5</b><span class="mono">announced on x</span></div>
-    <div class="num" data-r style="--d:.16s"><b>6</b><span class="mono">on github only</span></div>
-    <div class="num" data-r style="--d:.24s"><b>2<i>wip</i></b><span class="mono">still cooking</span></div>
-  </div>
+<!-- marquee -->
+<div class="marq" aria-hidden="true"><div class="marq-in" id="marq"></div></div>
+
+<!-- TRADER -->
+<section class="sec" id="trader">
   <div class="wrap">
-    <div class="months" role="img" aria-label="projects per month: june 1, july to october none, november 7, december 3"><div class="mo " data-m="jun"><i></i></div><div class="mo zero" data-m="jul"></div><div class="mo zero" data-m="aug"></div><div class="mo zero" data-m="sep"></div><div class="mo zero" data-m="oct"></div><div class="mo " data-m="nov"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="mo " data-m="dec"><i></i><i></i><i></i></div></div>
-    <p class="months-note" data-r>first one was june. then a quiet stretch, then seven in the second half of november and three more by the 5th of december.</p>
+    <p class="eyebrow mono" data-r>01 / trader</p>
+    <h2 class="h2" data-r>Long. Short.<br><em>Repeat.</em></h2>
+    <p class="lede" data-r>Active on Hyperliquid, mostly HYPE, trading both sides. Memecoin plays when something is moving. No screenshots of profit here. The chart below is the live market he trades.</p>
+
+    <div class="terminal tilt-lite" id="term" data-r>
+      <div class="term-top">
+        <div class="term-sym"><b>HYPE</b><span class="mono">hyperliquid perp</span></div>
+        <div class="term-px"><span class="px" id="px">—</span><span class="chg mono" id="chg">—</span></div>
+        <div class="tf mono" role="tablist" aria-label="timeframe">
+          <button role="tab" aria-selected="true" data-tf="1h" type="button">1h</button>
+          <button role="tab" aria-selected="false" data-tf="1d" type="button">1d</button>
+        </div>
+      </div>
+      <div class="chart-wrap"><canvas id="chart" role="img" aria-label="HYPE candlestick chart, live from Hyperliquid"></canvas><div class="tip mono" id="tip" hidden></div></div>
+      <div class="term-stats mono">
+        <div><span>mark</span><b id="s-mark">—</b></div>
+        <div><span>funding / 1h</span><b id="s-fund">—</b></div>
+        <div><span>24h volume</span><b id="s-vol">—</b></div>
+        <div><span>open interest</span><b id="s-oi">—</b></div>
+      </div>
+      <p class="term-src mono"><i class="live-dot" id="livedot"></i><span id="src">snapshot · Dec 6, 2026 12:00 WAT</span><span class="sp"></span><span>source: api.hyperliquid.xyz public info</span></p>
+    </div>
+
+    <div class="trio">
+      <div class="tile" data-r><span class="mono">hype</span><h3>Hyperliquid is home base.</h3><p>Long and short, both sides, whatever the tape says.</p></div>
+      <div class="tile" data-r style="--d:.08s"><span class="mono">memecoins</span><h3>Plays on the side.</h3><p>When a coin is moving, he is usually already in the replies.</p></div>
+      <div class="tile" data-r style="--d:.16s"><span class="mono">timeline</span><h3>Reads the tape out loud.</h3><p>Volume, flows and the occasional dump, posted as it happens.</p></div>
+    </div>
+
+    <h3 class="sub" data-r>From the timeline <small class="mono">real posts, counts as of dec 6, 2026</small></h3>
+    <div class="posts"><a class="post tilt " href="https://x.com/voidHL/status/2129510186003935265" target="_blank" rel="noopener" data-r>
+  <div class="post-top mono"><span class="tag">market read</span><span>dec 6</span></div>
+  <p class="post-text">quiet sunday on hyperliquid.<br><br>$10.45b in 24h.<br>$7.04b tvl.<br>$92.9m to holders in 30d.<br><br>the machine just runs.</p>
+  <div class="post-foot mono"><span><b>19</b> likes</span><span><b>390</b> views</span><span class="go">on x <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></span></div>
+</a>
+<a class="post tilt " href="https://x.com/voidHL/status/2127008268358668479" target="_blank" rel="noopener" data-r>
+  <div class="post-top mono"><span class="tag">market read</span><span>nov 29</span></div>
+  <p class="post-text">wall street is closed.<br>hyperliquid isn&#x27;t.<br><br>$461m of stocks, indices, oil and gold traded in the last 24 hours.</p>
+  <div class="post-foot mono"><span><b>24</b> likes</span><span><b>663</b> views</span><span class="go">on x <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></span></div>
+</a>
+<a class="post tilt " href="https://x.com/voidHL/status/2126573153900187864" target="_blank" rel="noopener" data-r>
+  <div class="post-top mono"><span class="tag">market read</span><span>nov 28</span></div>
+  <p class="post-text">top 20 markets on hyperliquid by volume today: 14 of them aren&#x27;t crypto.</p>
+  <div class="post-foot mono"><span><b>18</b> likes</span><span><b>496</b> views</span><span class="go">on x <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></span></div>
+</a>
+<a class="post tilt " href="https://x.com/voidHL/status/2127099742861611450" target="_blank" rel="noopener" data-r>
+  <div class="post-top mono"><span class="tag">honest</span><span>nov 29</span></div>
+  <p class="post-text">november dumped on me 😭</p>
+  <div class="post-foot mono"><span><b>59</b> likes</span><span><b>1.7k</b> views</span><span class="go">on x <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></span></div>
+</a>
+<a class="post tilt " href="https://x.com/voidHL/status/2128839923549802536" target="_blank" rel="noopener" data-r>
+  <div class="post-top mono"><span class="tag">honest</span><span>dec 4</span></div>
+  <p class="post-text">market so bad im about to start selling courses</p>
+  <div class="post-foot mono"><span><b>69</b> likes</span><span><b>1.1k</b> views</span><span class="go">on x <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></span></div>
+</a>
+<a class="post tilt " href="https://x.com/voidHL/status/2129106157503680625" target="_blank" rel="noopener" data-r>
+  <div class="post-top mono"><span class="tag">honest</span><span>dec 5</span></div>
+  <p class="post-text">time to get a job bros , it’s over</p>
+  <div class="post-foot mono"><span><b>110</b> likes</span><span><b>1k</b> views</span><span class="go">on x <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></span></div>
+</a></div>
   </div>
 </section>
 
-<section id="work" aria-labelledby="work-h">
+<!-- KOL -->
+<section class="sec sec-kol" id="kol">
   <div class="wrap">
-    <div class="work-head"><h2 id="work-h" data-r>the <em>work</em></h2><p data-r style="--d:.1s">newest first. every link goes to the live thing, the post where i announced it, or the code.</p></div>
-    <article class="entry" id="ajo" data-i="01">
-  <a class="media" href="https://maximusdigitals.github.io/ajo/" target="_blank" rel="noopener" aria-label="open Ajo" data-r><img src="assets/ajo.jpg" alt="Ajo on a phone screen: save together, take turns" width="1200" height="750" loading="lazy"></a>
-  <div class="body">
-    <div class="idx" aria-hidden="true" data-r>01</div>
-    <div class="when mono" data-r style="--d:.05s"><span>first seen 05 dec 2026</span><span class="src">github only</span></div>
-    <h3 data-r style="--d:.1s"><a href="https://maximusdigitals.github.io/ajo/" target="_blank" rel="noopener">Ajo</a></h3>
-    <p class="desc" data-r style="--d:.15s">a savings circle for friends anywhere. everyone puts in the same amount each week and one person takes the whole pot, until everyone&#x27;s had a turn. made for the CoinGecko Long Tail hackathon, consumer apps track.</p>
-    <dl class="meta" data-r style="--d:.2s"><dt class="mono">type</dt><dd>app</dd><dt class="mono">status</dt><dd><span class="dot "></span>live</dd><dt class="mono">entry</dt><dd>hackathon entry</dd></dl>
-    <div class="links" data-r style="--d:.25s"><a class="btn" href="https://maximusdigitals.github.io/ajo/" target="_blank" rel="noopener">open ajo <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://github.com/Maximusdigitals/ajo" target="_blank" rel="noopener">source ↗</a></div>
+    <p class="eyebrow mono" data-r>02 / kol + marketing</p>
+    <h2 class="h2" data-r>Loud on the<br><em>timeline.</em></h2>
+
+    <div class="perp" data-r>
+      <div class="perp-l">
+        <span class="chip mono"><i class="dot"></i>current role</span>
+        <h3>Perp City</h3>
+        <p class="perp-role">Intern and marketing consultant since <b>Oct 20, 2026</b>, working on community growth.</p>
+        <p class="perp-d">Perp City is a perp exchange on Arbitrum, built by Strobe Labs, where you trade indices of real-world and internet data instead of just token prices.</p>
+        <a class="btn mag" href="https://x.com/perpdotcity" target="_blank" rel="noopener">@perpdotcity <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a>
+      </div>
+      <div class="perp-r">
+        <div class="stat"><b data-count="days" id="c-days">47</b><span class="mono">days at perp city</span></div>
+        <div class="stat"><b data-count="3411">3,411</b><span class="mono">followers on x · dec 6</span></div>
+        <div class="stat"><b data-count="5">5</b><span class="mono">promo partnerships</span></div>
+      </div>
+    </div>
+    <div class="posts p3"><a class="post tilt " href="https://x.com/voidHL/status/2118740674963194065" target="_blank" rel="noopener" data-r>
+  <div class="post-top mono"><span class="tag">perp city</span><span>nov 6</span></div>
+  <p class="post-text">you can now long and short internet security itself on perp city.<br><br>these news of hacks and vulnerabilities can finally be levied against something profitable<br><br>gPerp</p>
+  <div class="post-foot mono"><span><b>46</b> likes</span><span><b>884</b> views</span><span class="go">on x <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></span></div>
+</a>
+<a class="post tilt " href="https://x.com/voidHL/status/2118370594580292093" target="_blank" rel="noopener" data-r>
+  <div class="post-top mono"><span class="tag">perp city</span><span>nov 5</span></div>
+  <p class="post-text">perps used to be just for price<br><br>now they’re for whatever you want<br><br><span class="at">@perpdotcity</span> lets you long or short real signals and internet trends.<br><br>on-chain. non-custodial. settled by actual data.</p>
+  <div class="post-foot mono"><span><b>29</b> likes</span><span><b>553</b> views</span><span class="go">on x <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></span></div>
+</a>
+<a class="post tilt " href="https://x.com/voidHL/status/2123451529017671715" target="_blank" rel="noopener" data-r>
+  <div class="post-top mono"><span class="tag">perp city</span><span>nov 19</span></div>
+  <p class="post-text">psa for <span class="at">@perpdotcity</span> traders<br>contract migration is this friday, 10am est. close any open positions before then. trading pauses briefly, then resumes same day on fully audited contracts</p>
+  <div class="post-foot mono"><span><b>20</b> likes</span><span><b>460</b> views</span><span class="go">on x <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></span></div>
+</a></div>
+
+    <div class="ring-block">
+      <div class="ring-copy">
+        <h3 class="sub" data-r>Worked with</h3>
+        <p class="lede" data-r>Drag the ring. Tap a plate to open the team on X.</p>
+        <ul class="plist" data-r><li><a href="https://x.com/perpdotcity" target="_blank" rel="noopener"><span class="pn">Perp City</span><span class="pr mono">intern + marketing consultant</span><i><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></i></a></li>
+<li><a href="https://x.com/novadotmarkets" target="_blank" rel="noopener"><span class="pn">Nova Markets</span><span class="pr mono">promo partnership</span><i><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></i></a></li>
+<li><a href="https://x.com/magicmarkets" target="_blank" rel="noopener"><span class="pn">Magic Markets</span><span class="pr mono">promo partnership · Thumper extension</span><i><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></i></a></li>
+<li><span class="nolink"><span class="pn">Vertical Prop</span><span class="pr mono">promo partnership</span></span></li>
+<li><a href="https://x.com/housebets" target="_blank" rel="noopener"><span class="pn">Housebets</span><span class="pr mono">promo partnership</span><i><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></i></a></li>
+<li><a href="https://x.com/Muse" target="_blank" rel="noopener"><span class="pn">Muse</span><span class="pr mono">promo partnership</span><i><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></i></a></li></ul>
+      </div>
+      <div class="ring-stage" id="ringStage"><canvas id="ringCanvas" aria-hidden="true"></canvas><div class="ring-fb" aria-hidden="true"></div></div>
+    </div>
+
+    <h3 class="sub" data-r>Best performing <small class="mono">real posts, counts as of dec 6, 2026</small></h3>
+    <div class="posts p3"><a class="post tilt " href="https://x.com/voidHL/status/2126805793756594223" target="_blank" rel="noopener" data-r>
+  <div class="post-top mono"><span class="tag">ct humor · best reach</span><span>nov 28</span></div>
+  <p class="post-text">😭 please stop i don’t want an airdrop anymore</p>
+  <div class="post-foot mono"><span><b>104</b> likes</span><span><b>4.8k</b> views</span><span class="go">on x <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></span></div>
+</a>
+<a class="post tilt " href="https://x.com/voidHL/status/2127279205524119554" target="_blank" rel="noopener" data-r>
+  <div class="post-top mono"><span class="tag">ct humor</span><span>nov 30</span></div>
+  <p class="post-text">oh? an aguero moment</p>
+  <div class="post-foot mono"><span><b>80</b> likes</span><span><b>942</b> views</span><span class="go">on x <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></span></div>
+</a>
+<a class="post tilt " href="https://x.com/voidHL/status/2113747328767086789" target="_blank" rel="noopener" data-r>
+  <div class="post-top mono"><span class="tag">magic markets</span><span>oct 23</span></div>
+  <p class="post-text">my new pre-game ritual takes 10 seconds:<br><br>1. pick the side<br>2. open thumper<br>3. buy wherever it’s actually cheaper<br><br>that’s it<br><br>free, no account, and it counts the fees your screen doesn’t show you<br><br><span class="at">@magicmarkets</span> is zero commission, so it’s cheaper there more often than you’d think.</p>
+  <div class="post-foot mono"><span><b>15</b> likes</span><span><b>392</b> views</span><span class="go">on x <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></span></div>
+</a></div>
   </div>
-</article><article class="entry" id="sakiyomi-perps" data-i="02">
-  <a class="media" href="https://maximusdigitals.github.io/sakiyomi/" target="_blank" rel="noopener" aria-label="open Sakiyomi Perps" data-r><img src="assets/sakiyomi.jpg" alt="Ink-wash mountains with a red sun and a torii gate" width="1200" height="750" loading="lazy" style="object-position:50% 18%"></a>
-  <div class="body">
-    <div class="idx" aria-hidden="true" data-r>02</div>
-    <div class="when mono" data-r style="--d:.05s"><span>first seen 03 dec 2026</span><span class="src">posted on x</span></div>
-    <h3 data-r style="--d:.1s"><a href="https://maximusdigitals.github.io/sakiyomi/" target="_blank" rel="noopener">Sakiyomi Perps</a></h3>
-    <p class="desc" data-r style="--d:.15s">two samurai, one real SOL price. every 10 seconds you call long or short: right call lands the hit, wrong call and he hits you. free, no wallet, demo points only.</p>
-    <dl class="meta" data-r style="--d:.2s"><dt class="mono">type</dt><dd>game</dd><dt class="mono">status</dt><dd><span class="dot "></span>live</dd><dt class="mono">posted</dt><dd>05 dec 2026</dd><dt class="mono">on x</dt><dd>6 likes · 114 views</dd></dl>
-    <div class="links" data-r style="--d:.25s"><a class="btn" href="https://maximusdigitals.github.io/sakiyomi/" target="_blank" rel="noopener">play sakiyomi <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://x.com/voidHL/status/2129283645294714986" target="_blank" rel="noopener">the post ↗</a><a class="lnk" href="https://github.com/Maximusdigitals/sakiyomi" target="_blank" rel="noopener">source ↗</a></div>
-  </div>
-</article><article class="entry" id="stocksplit" data-i="03">
-  <a class="media" href="https://maximusdigitals.github.io/stocksplit" target="_blank" rel="noopener" aria-label="open StockSplit" data-r><img src="assets/stocksplit.jpg" alt="StockSplit demo video thumbnail" width="1200" height="750" loading="lazy"></a>
-  <div class="body">
-    <div class="idx" aria-hidden="true" data-r>03</div>
-    <div class="when mono" data-r style="--d:.05s"><span>first seen 01 dec 2026</span><span class="src">posted on x</span></div>
-    <h3 data-r style="--d:.1s"><a href="https://maximusdigitals.github.io/stocksplit" target="_blank" rel="noopener">StockSplit</a></h3>
-    <p class="desc" data-r style="--d:.15s">compares every seller of the same tokenized stock and shows you the cheapest one. TSLA was 1.98% cheaper on one issuer than another. built for the CoinGecko Long Tail hackathon.</p>
-    <dl class="meta" data-r style="--d:.2s"><dt class="mono">type</dt><dd>tool</dd><dt class="mono">status</dt><dd><span class="dot "></span>live</dd><dt class="mono">entry</dt><dd>hackathon entry</dd><dt class="mono">posted</dt><dd>03 dec 2026</dd><dt class="mono">on x</dt><dd>24 likes · 892 views · 9 reposts</dd></dl>
-    <div class="links" data-r style="--d:.25s"><a class="btn" href="https://maximusdigitals.github.io/stocksplit" target="_blank" rel="noopener">try stocksplit <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://x.com/voidHL/status/2128405150377140702" target="_blank" rel="noopener">the post ↗</a><a class="lnk" href="https://github.com/Maximusdigitals/stocksplit" target="_blank" rel="noopener">source ↗</a></div>
-  </div>
-</article><article class="entry" id="lineage" data-i="04">
-  <a class="media" href="https://vamphunter.xyz/" target="_blank" rel="noopener" aria-label="open Lineage" data-r><img src="assets/lineage.jpg" alt="Vamp Hunter home page: every coin has an original" width="1200" height="750" loading="lazy"></a>
-  <div class="body">
-    <div class="idx" aria-hidden="true" data-r>04</div>
-    <div class="when mono" data-r style="--d:.05s"><span>first seen 26 nov 2026</span><span class="src">github only</span></div>
-    <h3 data-r style="--d:.1s"><a href="https://vamphunter.xyz/" target="_blank" rel="noopener">Lineage</a><small>vamp hunter, working name</small></h3>
-    <p class="desc" data-r style="--d:.15s">paste a Solana memecoin contract address and get a verdict on whether it&#x27;s a likely vamp of an older coin, with the original and the receipts.</p>
-    <dl class="meta" data-r style="--d:.2s"><dt class="mono">type</dt><dd>tool</dd><dt class="mono">status</dt><dd><span class="dot "></span>live</dd></dl>
-    <div class="links" data-r style="--d:.25s"><a class="btn" href="https://vamphunter.xyz/" target="_blank" rel="noopener">open vamp hunter <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://github.com/Maximusdigitals/lineage" target="_blank" rel="noopener">source ↗</a></div>
-  </div>
-</article><article class="entry" id="holdpad" data-i="05">
-  <a class="media" href="https://maximusdigitals.github.io/launchpad/" target="_blank" rel="noopener" aria-label="open Holdpad" data-r><img src="assets/holdpad.jpg" alt="Holdpad: paper hands pay, diamond hands get paid" width="1200" height="750" loading="lazy"></a>
-  <div class="body">
-    <div class="idx" aria-hidden="true" data-r>05</div>
-    <div class="when mono" data-r style="--d:.05s"><span>first seen 26 nov 2026</span><span class="src">github only</span></div>
-    <h3 data-r style="--d:.1s"><a href="https://maximusdigitals.github.io/launchpad/" target="_blank" rel="noopener">Holdpad</a><small>placeholder name</small></h3>
-    <p class="desc" data-r style="--d:.15s">a hold-to-earn meme coin launchpad. every coin trades on a bonding curve, early sellers forfeit their profit plus a penalty, and the longest holders split it. solidity contracts and a web front end, on base sepolia.</p>
-    <dl class="meta" data-r style="--d:.2s"><dt class="mono">type</dt><dd>app</dd><dt class="mono">status</dt><dd><span class="dot t"></span>testnet only</dd></dl>
-    <div class="links" data-r style="--d:.25s"><a class="btn" href="https://maximusdigitals.github.io/launchpad/" target="_blank" rel="noopener">open holdpad <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://github.com/Maximusdigitals/launchpad" target="_blank" rel="noopener">source ↗</a></div>
-  </div>
-</article><article class="entry" id="apogee" data-i="06">
-  <a class="media" href="https://maximusdigitals.github.io/apogee/" target="_blank" rel="noopener" aria-label="open Apogee" data-r><img src="assets/apogee.jpg" alt="Apogee: a journey through the solar system" width="1200" height="750" loading="lazy"></a>
-  <div class="body">
-    <div class="idx" aria-hidden="true" data-r>06</div>
-    <div class="when mono" data-r style="--d:.05s"><span>first seen 26 nov 2026</span><span class="src">posted on x</span></div>
-    <h3 data-r style="--d:.1s"><a href="https://maximusdigitals.github.io/apogee/" target="_blank" rel="noopener">Apogee</a></h3>
-    <p class="desc" data-r style="--d:.15s">a solar system you can fly through on your phone. spin the planets, zoom into earth, find the green light for a little easter egg. three.js.</p>
-    <dl class="meta" data-r style="--d:.2s"><dt class="mono">type</dt><dd>site</dd><dt class="mono">status</dt><dd><span class="dot "></span>live</dd><dt class="mono">posted</dt><dd>26 nov 2026</dd><dt class="mono">on x</dt><dd>12 likes · 932 views</dd></dl>
-    <div class="links" data-r style="--d:.25s"><a class="btn" href="https://maximusdigitals.github.io/apogee/" target="_blank" rel="noopener">fly through apogee <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://x.com/voidHL/status/2125879532070858974" target="_blank" rel="noopener">the post ↗</a><a class="lnk" href="https://github.com/Maximusdigitals/apogee" target="_blank" rel="noopener">source ↗</a></div>
-  </div>
-</article><article class="entry" id="brightwater-zoo" data-i="07">
-  <a class="media" href="https://maximusdigitals.github.io/brightwater/" target="_blank" rel="noopener" aria-label="open Brightwater Zoo" data-r><img src="assets/brightwater.jpg" alt="Brightwater Zoological Gardens site" width="1200" height="750" loading="lazy"></a>
-  <div class="body">
-    <div class="idx" aria-hidden="true" data-r>07</div>
-    <div class="when mono" data-r style="--d:.05s"><span>first seen 25 nov 2026</span><span class="src">github only</span></div>
-    <h3 data-r style="--d:.1s"><a href="https://maximusdigitals.github.io/brightwater/" target="_blank" rel="noopener">Brightwater Zoo</a></h3>
-    <p class="desc" data-r style="--d:.15s">walk a 3D zoo: fifty animals, one winding avenue, gates close at 6.</p>
-    <dl class="meta" data-r style="--d:.2s"><dt class="mono">type</dt><dd>site</dd><dt class="mono">status</dt><dd><span class="dot "></span>live</dd></dl>
-    <div class="links" data-r style="--d:.25s"><a class="btn" href="https://maximusdigitals.github.io/brightwater/" target="_blank" rel="noopener">walk brightwater <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://github.com/Maximusdigitals/brightwater" target="_blank" rel="noopener">source ↗</a></div>
-  </div>
-</article><article class="entry" id="marlowe" data-i="08">
-  <a class="media" href="https://maximusdigitals.github.io/marlowe/" target="_blank" rel="noopener" aria-label="open Marlowe" data-r><img src="assets/marlowe.jpg" alt="Marlowe Private Cinema site" width="1200" height="750" loading="lazy"></a>
-  <div class="body">
-    <div class="idx" aria-hidden="true" data-r>08</div>
-    <div class="when mono" data-r style="--d:.05s"><span>first seen 22 nov 2026</span><span class="src">posted on x</span></div>
-    <h3 data-r style="--d:.1s"><a href="https://maximusdigitals.github.io/marlowe/" target="_blank" rel="noopener">Marlowe</a></h3>
-    <p class="desc" data-r style="--d:.15s">a luxury private cinema rental site. twelve seats, one screen, nobody else. i posted it as “i vibecoded a site for cinema” while testing things.</p>
-    <dl class="meta" data-r style="--d:.2s"><dt class="mono">type</dt><dd>site</dd><dt class="mono">status</dt><dd><span class="dot "></span>live</dd><dt class="mono">posted</dt><dd>22 nov 2026</dd><dt class="mono">on x</dt><dd>21 likes · 664 views · 11 replies</dd></dl>
-    <div class="links" data-r style="--d:.25s"><a class="btn" href="https://maximusdigitals.github.io/marlowe/" target="_blank" rel="noopener">book a screening <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://x.com/voidHL/status/2124512356583756239" target="_blank" rel="noopener">the post ↗</a><a class="lnk" href="https://github.com/Maximusdigitals/marlowe" target="_blank" rel="noopener">source ↗</a></div>
-  </div>
-</article><article class="entry" id="the-test" data-i="09">
-  <a class="media" href="https://maximusdigitals.github.io/the-test/" target="_blank" rel="noopener" aria-label="open The Test" data-r><img src="assets/thetest.jpg" alt="The Test: find your archetype" width="1200" height="750" loading="lazy"></a>
-  <div class="body">
-    <div class="idx" aria-hidden="true" data-r>09</div>
-    <div class="when mono" data-r style="--d:.05s"><span>first seen 22 nov 2026</span><span class="src">github only</span></div>
-    <h3 data-r style="--d:.1s"><a href="https://maximusdigitals.github.io/the-test/" target="_blank" rel="noopener">The Test</a></h3>
-    <p class="desc" data-r style="--d:.15s">a calm personality test. it isn&#x27;t. fifteen questions, finds your archetype, runs privately on your device.</p>
-    <dl class="meta" data-r style="--d:.2s"><dt class="mono">type</dt><dd>app</dd><dt class="mono">status</dt><dd><span class="dot "></span>live</dd></dl>
-    <div class="links" data-r style="--d:.25s"><a class="btn" href="https://maximusdigitals.github.io/the-test/" target="_blank" rel="noopener">take the test <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://github.com/Maximusdigitals/the-test" target="_blank" rel="noopener">source ↗</a></div>
-  </div>
-</article><article class="entry" id="ratemypfp" data-i="10">
-  <a class="media" href="https://maximusdigitals.github.io/rate-my-pfp/" target="_blank" rel="noopener" aria-label="open ratemypfp" data-r><img src="assets/ratemypfp.jpg" alt="ratemypfp: drop your pfp, get your vibe score" width="1200" height="750" loading="lazy"></a>
-  <div class="body">
-    <div class="idx" aria-hidden="true" data-r>10</div>
-    <div class="when mono" data-r style="--d:.05s"><span>first seen 22 nov 2026</span><span class="src">github only</span></div>
-    <h3 data-r style="--d:.1s"><a href="https://maximusdigitals.github.io/rate-my-pfp/" target="_blank" rel="noopener">ratemypfp</a></h3>
-    <p class="desc" data-r style="--d:.15s">drop your pfp, get your vibe score. processed on your device, nothing uploaded.</p>
-    <dl class="meta" data-r style="--d:.2s"><dt class="mono">type</dt><dd>tool</dd><dt class="mono">status</dt><dd><span class="dot "></span>live</dd></dl>
-    <div class="links" data-r style="--d:.25s"><a class="btn" href="https://maximusdigitals.github.io/rate-my-pfp/" target="_blank" rel="noopener">get a vibe score <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://github.com/Maximusdigitals/rate-my-pfp" target="_blank" rel="noopener">source ↗</a></div>
-  </div>
-</article><article class="entry" id="rug-or-hug" data-i="11">
-  <a class="media" href="https://maximusdigitals.github.io/rug-and-hug/" target="_blank" rel="noopener" aria-label="open Rug or Hug" data-r><img src="assets/rughug.jpg" alt="Rug or Hug on a phone: start internship" width="1200" height="750" loading="lazy"></a>
-  <div class="body">
-    <div class="idx" aria-hidden="true" data-r>11</div>
-    <div class="when mono" data-r style="--d:.05s"><span>first seen 19 jun 2026</span><span class="src">posted on x</span></div>
-    <h3 data-r style="--d:.1s"><a href="https://maximusdigitals.github.io/rug-and-hug/" target="_blank" rel="noopener">Rug or Hug</a></h3>
-    <p class="desc" data-r style="--d:.15s">a crypto-twitter survival game, made for fun: twenty days, twenty narratives, zero due diligence. a mobile internship simulator that runs in the browser.</p>
-    <dl class="meta" data-r style="--d:.2s"><dt class="mono">type</dt><dd>game</dd><dt class="mono">status</dt><dd><span class="dot "></span>live</dd><dt class="mono">posted</dt><dd>27 jun 2026</dd><dt class="mono">on x</dt><dd>25 likes · 499 views · 11 replies</dd></dl>
-    <div class="links" data-r style="--d:.25s"><a class="btn" href="https://maximusdigitals.github.io/rug-and-hug/" target="_blank" rel="noopener">play rug or hug <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://x.com/voidHL/status/2070893397078937955" target="_blank" rel="noopener">the post ↗</a><a class="lnk" href="https://github.com/Maximusdigitals/rug-and-hug" target="_blank" rel="noopener">source ↗</a></div>
+</section>
+
+<!-- BUILDER -->
+<section class="sec" id="builder">
+  <div class="wrap">
+    <p class="eyebrow mono" data-r>03 / builder</p>
+    <h2 class="h2" data-r>Ships on<br><em>weekends.</em></h2>
+    <p class="lede" data-r>11 builds, all public. Hover a card to tilt it, tap to flip it for the details, the live link and the source.</p>
+    <div class="counters">
+      <div class="stat" data-r><b data-count="11">11</b><span class="mono">builds shown</span></div>
+      <div class="stat" data-r><b data-count="15">15</b><span class="mono">public repos on github</span></div>
+      <div class="stat" data-r><b data-count="2">2</b><span class="mono">coingecko hackathon entries</span></div>
+    </div>
+    <div class="cards">
+<article class="flip" data-r style="--d:0.00s">
+  <div class="flip-in">
+    <div class="face front">
+      <img src="assets/sakiyomi.jpg" alt="Ink-wash mountains with a red sun and a torii gate" width="1200" height="630" loading="lazy" style="object-position:50% 16%">
+      <div class="front-bar"><span class="num mono">01</span><h3>Sakiyomi Perps</h3><span class="chip mono"><i class="dot "></i>live</span></div>
+      <button class="flipbtn mono" type="button" aria-label="flip Sakiyomi Perps card for details" aria-pressed="false">details</button>
+    </div>
+    <div class="face back">
+      <div class="back-top mono"><span>game</span><span>first seen dec 3, 2026</span></div>
+      <h3>Sakiyomi Perps</h3>
+      <p>Two samurai, one real SOL price. Every 10 seconds you call long or short: right call lands the hit, wrong call and he hits you. Free, no wallet, demo points only.</p>
+      <div class="back-links"><a class="btn mag" href="https://maximusdigitals.github.io/sakiyomi/" target="_blank" rel="noopener">open it <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://github.com/Maximusdigitals/sakiyomi" target="_blank" rel="noopener">source <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://x.com/voidHL/status/2129283645294714986" target="_blank" rel="noopener">the post <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></div>
+      <button class="flipbtn mono" type="button" aria-label="flip Sakiyomi Perps card back" tabindex="-1">back</button>
+    </div>
   </div>
 </article>
+<article class="flip" data-r style="--d:0.08s">
+  <div class="flip-in">
+    <div class="face front">
+      <img src="assets/stocksplit.jpg" alt="StockSplit demo video thumbnail" width="1200" height="630" loading="lazy">
+      <div class="front-bar"><span class="num mono">02</span><h3>StockSplit</h3><span class="chip mono"><i class="dot "></i>live</span></div>
+      <button class="flipbtn mono" type="button" aria-label="flip StockSplit card for details" aria-pressed="false">details</button>
+    </div>
+    <div class="face back">
+      <div class="back-top mono"><span>tool</span><span>first seen dec 1, 2026</span></div>
+      <h3>StockSplit</h3>
+      <p>Compares every seller of the same tokenized stock and shows the cheapest. TSLA was 1.98% cheaper on one issuer than another. Built for the CoinGecko Long Tail hackathon.</p>
+      <div class="back-links"><a class="btn mag" href="https://maximusdigitals.github.io/stocksplit/" target="_blank" rel="noopener">open it <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://github.com/Maximusdigitals/stocksplit" target="_blank" rel="noopener">source <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://x.com/voidHL/status/2128405150377140702" target="_blank" rel="noopener">the post <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></div>
+      <button class="flipbtn mono" type="button" aria-label="flip StockSplit card back" tabindex="-1">back</button>
+    </div>
+  </div>
+</article>
+<article class="flip" data-r style="--d:0.16s">
+  <div class="flip-in">
+    <div class="face front">
+      <img src="assets/ajo.jpg" alt="Ajo on a phone screen: save together, take turns" width="1200" height="630" loading="lazy">
+      <div class="front-bar"><span class="num mono">03</span><h3>Ajo</h3><span class="chip mono"><i class="dot "></i>live</span></div>
+      <button class="flipbtn mono" type="button" aria-label="flip Ajo card for details" aria-pressed="false">details</button>
+    </div>
+    <div class="face back">
+      <div class="back-top mono"><span>app</span><span>first seen dec 5, 2026</span></div>
+      <h3>Ajo</h3>
+      <p>A savings circle for friends anywhere. Everyone puts in the same amount each week and one person takes the pot, until everyone has had a turn. CoinGecko Long Tail hackathon, consumer apps track.</p>
+      <div class="back-links"><a class="btn mag" href="https://maximusdigitals.github.io/ajo/" target="_blank" rel="noopener">open it <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://github.com/Maximusdigitals/ajo" target="_blank" rel="noopener">source <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></div>
+      <button class="flipbtn mono" type="button" aria-label="flip Ajo card back" tabindex="-1">back</button>
+    </div>
+  </div>
+</article>
+<article class="flip" data-r style="--d:0.00s">
+  <div class="flip-in">
+    <div class="face front">
+      <img src="assets/lineage.jpg" alt="Vamp Hunter home page: every coin has an original" width="1200" height="630" loading="lazy">
+      <div class="front-bar"><span class="num mono">04</span><h3>Lineage<small>vamp hunter</small></h3><span class="chip mono"><i class="dot "></i>live</span></div>
+      <button class="flipbtn mono" type="button" aria-label="flip Lineage card for details" aria-pressed="false">details</button>
+    </div>
+    <div class="face back">
+      <div class="back-top mono"><span>tool</span><span>first seen nov 26, 2026</span></div>
+      <h3>Lineage<small>vamp hunter</small></h3>
+      <p>Paste a Solana memecoin contract address and get a verdict on whether it is a likely vamp of an older coin, with the original and the receipts.</p>
+      <div class="back-links"><a class="btn mag" href="https://vamphunter.xyz/" target="_blank" rel="noopener">open it <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://github.com/Maximusdigitals/lineage" target="_blank" rel="noopener">source <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></div>
+      <button class="flipbtn mono" type="button" aria-label="flip Lineage card back" tabindex="-1">back</button>
+    </div>
+  </div>
+</article>
+<article class="flip" data-r style="--d:0.08s">
+  <div class="flip-in">
+    <div class="face front">
+      <img src="assets/holdpad.jpg" alt="Holdpad: paper hands pay, diamond hands get paid" width="1200" height="630" loading="lazy">
+      <div class="front-bar"><span class="num mono">05</span><h3>Holdpad</h3><span class="chip mono"><i class="dot t"></i>testnet only</span></div>
+      <button class="flipbtn mono" type="button" aria-label="flip Holdpad card for details" aria-pressed="false">details</button>
+    </div>
+    <div class="face back">
+      <div class="back-top mono"><span>app</span><span>first seen nov 26, 2026</span></div>
+      <h3>Holdpad</h3>
+      <p>A hold-to-earn memecoin launchpad. Coins trade on a bonding curve, early sellers forfeit profit plus a penalty, and the longest holders split it. Solidity contracts on Base Sepolia, testnet only.</p>
+      <div class="back-links"><a class="btn mag" href="https://maximusdigitals.github.io/launchpad/" target="_blank" rel="noopener">open it <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://github.com/Maximusdigitals/launchpad" target="_blank" rel="noopener">source <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></div>
+      <button class="flipbtn mono" type="button" aria-label="flip Holdpad card back" tabindex="-1">back</button>
+    </div>
+  </div>
+</article>
+<article class="flip" data-r style="--d:0.16s">
+  <div class="flip-in">
+    <div class="face front">
+      <img src="assets/apogee.jpg" alt="Apogee: a journey through the solar system" width="1200" height="630" loading="lazy">
+      <div class="front-bar"><span class="num mono">06</span><h3>Apogee</h3><span class="chip mono"><i class="dot "></i>live</span></div>
+      <button class="flipbtn mono" type="button" aria-label="flip Apogee card for details" aria-pressed="false">details</button>
+    </div>
+    <div class="face back">
+      <div class="back-top mono"><span>3d site</span><span>first seen nov 26, 2026</span></div>
+      <h3>Apogee</h3>
+      <p>A solar system you can fly through on your phone, seen from an astronaut’s visor. Spin the planets, zoom into earth, find the green light. Three.js.</p>
+      <div class="back-links"><a class="btn mag" href="https://maximusdigitals.github.io/apogee/" target="_blank" rel="noopener">open it <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://github.com/Maximusdigitals/apogee" target="_blank" rel="noopener">source <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://x.com/voidHL/status/2125879532070858974" target="_blank" rel="noopener">the post <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></div>
+      <button class="flipbtn mono" type="button" aria-label="flip Apogee card back" tabindex="-1">back</button>
+    </div>
+  </div>
+</article>
+<article class="flip" data-r style="--d:0.00s">
+  <div class="flip-in">
+    <div class="face front">
+      <img src="assets/brightwater.jpg" alt="Brightwater Zoological Gardens site" width="1200" height="630" loading="lazy">
+      <div class="front-bar"><span class="num mono">07</span><h3>Brightwater Zoo</h3><span class="chip mono"><i class="dot "></i>live</span></div>
+      <button class="flipbtn mono" type="button" aria-label="flip Brightwater Zoo card for details" aria-pressed="false">details</button>
+    </div>
+    <div class="face back">
+      <div class="back-top mono"><span>3d site</span><span>first seen nov 25, 2026</span></div>
+      <h3>Brightwater Zoo</h3>
+      <p>Walk a 3D zoo: fifty animals, one winding avenue, gates close at 6.</p>
+      <div class="back-links"><a class="btn mag" href="https://maximusdigitals.github.io/brightwater/" target="_blank" rel="noopener">open it <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://github.com/Maximusdigitals/brightwater" target="_blank" rel="noopener">source <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></div>
+      <button class="flipbtn mono" type="button" aria-label="flip Brightwater Zoo card back" tabindex="-1">back</button>
+    </div>
+  </div>
+</article>
+<article class="flip" data-r style="--d:0.08s">
+  <div class="flip-in">
+    <div class="face front">
+      <img src="assets/marlowe.jpg" alt="Marlowe Private Cinema site" width="1200" height="630" loading="lazy">
+      <div class="front-bar"><span class="num mono">08</span><h3>Marlowe</h3><span class="chip mono"><i class="dot "></i>live</span></div>
+      <button class="flipbtn mono" type="button" aria-label="flip Marlowe card for details" aria-pressed="false">details</button>
+    </div>
+    <div class="face back">
+      <div class="back-top mono"><span>site</span><span>first seen nov 22, 2026</span></div>
+      <h3>Marlowe</h3>
+      <p>A luxury private cinema rental site. Twelve seats, one screen, nobody else.</p>
+      <div class="back-links"><a class="btn mag" href="https://maximusdigitals.github.io/marlowe/" target="_blank" rel="noopener">open it <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://github.com/Maximusdigitals/marlowe" target="_blank" rel="noopener">source <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://x.com/voidHL/status/2124512356583756239" target="_blank" rel="noopener">the post <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></div>
+      <button class="flipbtn mono" type="button" aria-label="flip Marlowe card back" tabindex="-1">back</button>
+    </div>
+  </div>
+</article>
+<article class="flip" data-r style="--d:0.16s">
+  <div class="flip-in">
+    <div class="face front">
+      <img src="assets/thetest.jpg" alt="The Test: find your archetype" width="1200" height="630" loading="lazy">
+      <div class="front-bar"><span class="num mono">09</span><h3>The Test</h3><span class="chip mono"><i class="dot "></i>live</span></div>
+      <button class="flipbtn mono" type="button" aria-label="flip The Test card for details" aria-pressed="false">details</button>
+    </div>
+    <div class="face back">
+      <div class="back-top mono"><span>app</span><span>first seen nov 22, 2026</span></div>
+      <h3>The Test</h3>
+      <p>A calm personality test. It isn’t. Fifteen questions, finds your archetype, runs privately on your device.</p>
+      <div class="back-links"><a class="btn mag" href="https://maximusdigitals.github.io/the-test/" target="_blank" rel="noopener">open it <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://github.com/Maximusdigitals/the-test" target="_blank" rel="noopener">source <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></div>
+      <button class="flipbtn mono" type="button" aria-label="flip The Test card back" tabindex="-1">back</button>
+    </div>
+  </div>
+</article>
+<article class="flip" data-r style="--d:0.00s">
+  <div class="flip-in">
+    <div class="face front">
+      <img src="assets/ratemypfp.jpg" alt="ratemypfp: drop your pfp, get your vibe score" width="1200" height="630" loading="lazy">
+      <div class="front-bar"><span class="num mono">10</span><h3>ratemypfp</h3><span class="chip mono"><i class="dot "></i>live</span></div>
+      <button class="flipbtn mono" type="button" aria-label="flip ratemypfp card for details" aria-pressed="false">details</button>
+    </div>
+    <div class="face back">
+      <div class="back-top mono"><span>tool</span><span>first seen nov 22, 2026</span></div>
+      <h3>ratemypfp</h3>
+      <p>Drop your pfp, get your vibe score. Processed on your device, nothing uploaded.</p>
+      <div class="back-links"><a class="btn mag" href="https://maximusdigitals.github.io/rate-my-pfp/" target="_blank" rel="noopener">open it <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://github.com/Maximusdigitals/rate-my-pfp" target="_blank" rel="noopener">source <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></div>
+      <button class="flipbtn mono" type="button" aria-label="flip ratemypfp card back" tabindex="-1">back</button>
+    </div>
+  </div>
+</article>
+<article class="flip" data-r style="--d:0.08s">
+  <div class="flip-in">
+    <div class="face front">
+      <img src="assets/rughug.jpg" alt="Rug or Hug on a phone: start internship" width="1200" height="630" loading="lazy">
+      <div class="front-bar"><span class="num mono">11</span><h3>Rug or Hug</h3><span class="chip mono"><i class="dot "></i>live</span></div>
+      <button class="flipbtn mono" type="button" aria-label="flip Rug or Hug card for details" aria-pressed="false">details</button>
+    </div>
+    <div class="face back">
+      <div class="back-top mono"><span>game</span><span>first seen jun 19, 2026</span></div>
+      <h3>Rug or Hug</h3>
+      <p>A crypto-twitter survival game made for fun: twenty days, twenty narratives, zero due diligence. A mobile internship simulator in the browser.</p>
+      <div class="back-links"><a class="btn mag" href="https://maximusdigitals.github.io/rug-and-hug/" target="_blank" rel="noopener">open it <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://github.com/Maximusdigitals/rug-and-hug" target="_blank" rel="noopener">source <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a><a class="lnk" href="https://x.com/voidHL/status/2070893397078937955" target="_blank" rel="noopener">the post <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></div>
+      <button class="flipbtn mono" type="button" aria-label="flip Rug or Hug card back" tabindex="-1">back</button>
+    </div>
+  </div>
+</article>
+    </div>
+    <p class="gh-link" data-r><a class="btn mag" href="https://github.com/Maximusdigitals" target="_blank" rel="noopener">all repos on github <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a></p>
   </div>
 </section>
 
-<section class="sec" id="cooking" aria-labelledby="cook-h">
+<!-- IDENTITY -->
+<section class="sec sec-id" id="identity">
   <div class="wrap">
-    <h2 id="cook-h" data-r>still <em>cooking</em></h2>
-    <div class="cook">
-      <article data-r>
-        <div class="tag mono"><b>wip</b><span>jan 2026</span><span>3 likes · 163 views</span></div>
-        <blockquote>i'm currently vibecoding a real time options flow tracker that flags unusual activity.</blockquote>
-        <p>filters for size, premium and IV spikes. i said the UI still looked like slop. no link or update on x since.</p>
-        <a class="lnk" href="https://x.com/voidHL/status/2008757297917329869" target="_blank" rel="noopener">the post ↗</a>
-      </article>
-      <article data-r style="--d:.1s">
-        <div class="tag mono"><b>wip</b><span>4 dec 2026</span></div>
-        <blockquote>i'm building my bot as we speak, good results so far.</blockquote>
-        <p>said in a reply thread. no name or link yet.</p>
-        <a class="lnk" href="https://x.com/voidHL/status/2128869329521533251" target="_blank" rel="noopener">the reply ↗</a>
-      </article>
+    <p class="eyebrow mono" data-r>04 / onchain identity</p>
+    <div class="idrow">
+      <div class="idc tilt" data-r><span class="mono">elysium</span><b>void.els</b></div>
+      <a class="idc tilt" data-r style="--d:.08s" href="https://voidhl.moat.fun" target="_blank" rel="noopener"><span class="mono">agent id</span><b>voidhl.moat.fun <i><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></i></b></a>
+      <div class="idc tilt" data-r style="--d:.16s"><span class="mono">ptah · proof of agent</span><b>#37686</b></div>
+      <div class="idc tilt" data-r style="--d:.24s"><span class="mono">name</span><b>voidhl.ai</b></div>
     </div>
   </div>
 </section>
 
-<section class="sec small" aria-labelledby="nc-h">
+<!-- CTA -->
+<section class="cta" id="contact">
   <div class="wrap">
-    <h2 id="nc-h" data-r>also made, <em>not code</em></h2>
-    <div class="nc" data-r>
-      <a href="https://x.com/voidHL/status/2039776741074330001" target="_blank" rel="noopener"><span class="d mono">apr 2026</span><span class="t">psychological thriller short<small>made with PixVerse and CapCut for the PixVerse Spotlight Challenge.</small></span><span class="m mono">85 likes · 3,149 views ↗</span></a>
-      <a href="https://x.com/voidHL/status/2051365477000118671" target="_blank" rel="noopener"><span class="d mono">may 2026</span><span class="t">video made for a bounty<small>a short video for a creator bounty.</small></span><span class="m mono">26 likes · 726 views ↗</span></a>
-    </div>
+    <img class="cta-pfp" src="assets/pfp.jpg" alt="Void.hl avatar: spiky blond hair, gold earrings, black and gold jacket" width="120" height="120" data-r>
+    <h2 class="cta-h" data-r>Got a market,<br>a token or<br>a build?</h2>
+    <a class="cta-btn mag" href="https://x.com/messages/compose?recipient_id=1482944742887460866" target="_blank" rel="noopener" data-r><span>DM me on X</span><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></a>
+    <p class="cta-sub mono" data-r>@voidHL · <a href="https://x.com/voidHL" target="_blank" rel="noopener">x</a> · <a href="https://github.com/Maximusdigitals" target="_blank" rel="noopener">github</a></p>
   </div>
 </section>
 </main>
+<footer class="foot mono"><span>© 2026 void.hl</span><span>Trading is risky. Nothing here is financial advice. Partnership posts are promos.</span></footer>
 
-<footer id="elsewhere">
-  <div class="wrap">
-    <div class="big">
-      <a href="https://x.com/voidHL" target="_blank" rel="noopener" data-r aria-label="@voidHL on X">@voidhl <i>x ↗</i></a>
-      <a href="https://github.com/Maximusdigitals" target="_blank" rel="noopener" data-r style="--d:.08s">Maximusdigitals <i>github ↗</i></a>
-    </div>
-    <div class="fine mono">
-      <p>compiled from void.hl's own x posts and the public github account Maximusdigitals. likes and views as x reported them on 5 dec 2026. promos, referral posts, trade calls and other people's projects left out. thumbnails are from the posts or the live sites.</p>
-      <span>void.hl · 2026</span>
-    </div>
-  </div>
-</footer>
-<script src="main.js"></script>
+<script type="application/json" id="hl-snap">{"1h":[[1796209200000,66.327,66.87,66.191,66.739,119954],[1796212800000,66.739,67.096,66.602,66.865,111629],[1796216400000,66.856,66.999,66.43,66.741,99269],[1796220000000,66.74,67.722,66.087,67.257,347117],[1796223600000,67.256,67.269,65.918,66.579,425326],[1796227200000,66.588,67.075,66.186,66.476,90319],[1796230800000,66.476,66.569,65.811,66.317,190147],[1796234400000,66.321,66.364,65.801,66.005,78974],[1796238000000,66.003,67.663,66.0,67.275,507551],[1796241600000,67.289,67.536,66.363,66.391,214205],[1796245200000,66.391,66.433,65.249,65.891,406895],[1796248800000,65.889,66.022,65.443,65.482,144774],[1796252400000,65.483,65.642,64.117,64.158,688753],[1796256000000,64.162,64.295,63.71,63.785,564584],[1796259600000,63.786,64.317,63.204,63.8,537520],[1796263200000,63.776,64.173,63.446,63.74,254402],[1796266800000,63.727,65.0,63.547,64.644,369757],[1796270400000,64.664,65.108,63.699,63.749,603293],[1796274000000,63.734,63.749,60.899,61.223,1535904],[1796277600000,61.22,62.549,60.422,62.143,1151584],[1796281200000,62.143,62.345,60.55,61.349,693380],[1796284800000,61.325,61.821,61.077,61.244,266726],[1796288400000,61.244,61.486,59.04,59.858,1329831],[1796292000000,59.874,60.908,59.703,60.0,1111278],[1796295600000,60.001,60.181,58.804,59.029,671696],[1796299200000,59.032,59.059,57.0,57.504,1497631],[1796302800000,57.509,60.766,57.5,60.552,1465259],[1796306400000,60.573,64.343,60.494,63.33,2562880],[1796310000000,63.336,65.6,62.742,65.503,964445],[1796313600000,65.497,66.432,65.226,65.409,815084],[1796317200000,65.41,65.817,64.932,64.976,530774],[1796320800000,64.97,65.426,63.8,64.82,782661],[1796324400000,64.852,65.258,62.1,62.58,1162706],[1796328000000,62.581,64.762,61.929,64.438,1175836],[1796331600000,64.436,66.58,63.562,65.333,1031885],[1796335200000,65.362,67.01,65.224,65.897,763100],[1796338800000,65.897,66.035,64.947,65.223,237236],[1796342400000,65.246,65.927,64.836,65.153,264287],[1796346000000,65.176,66.068,64.68,64.695,143631],[1796349600000,64.706,64.825,63.522,63.896,397999],[1796353200000,63.892,64.491,63.33,63.331,213135],[1796356800000,63.331,63.581,62.193,62.302,329824],[1796360400000,62.288,62.551,61.746,61.887,370287],[1796364000000,61.872,63.444,61.69,62.64,283931],[1796367600000,62.64,64.865,62.322,63.966,1195346],[1796371200000,64.0,64.113,60.623,61.826,953211],[1796374800000,61.822,62.276,61.43,61.541,268123],[1796378400000,61.539,63.652,61.37,62.563,337435],[1796382000000,62.563,63.126,62.361,62.784,133243],[1796385600000,62.793,64.606,62.74,63.799,398375],[1796389200000,63.798,64.878,63.325,63.422,367764],[1796392800000,63.42,63.889,62.079,62.826,595626],[1796396400000,62.826,62.946,61.478,62.251,439134],[1796400000000,62.235,62.904,61.76,62.132,248831],[1796403600000,62.115,62.862,61.629,61.789,228759],[1796407200000,61.781,62.737,61.221,62.328,428064],[1796410800000,62.356,63.714,62.356,62.703,412960],[1796414400000,62.704,63.564,61.532,63.326,1085057],[1796418000000,63.327,63.86,61.814,62.205,484681],[1796421600000,62.222,62.734,58.005,61.131,1907593],[1796425200000,61.131,62.427,57.69,61.583,2471151],[1796428800000,61.582,62.38,59.361,59.538,713427],[1796432400000,59.537,60.182,57.516,58.139,1328001],[1796436000000,58.14,59.275,56.889,58.421,1282571],[1796439600000,58.416,59.843,57.87,59.327,475922],[1796443200000,59.328,60.4,59.051,59.681,337998],[1796446800000,59.68,60.637,58.9,58.929,333416],[1796450400000,58.928,59.772,58.742,59.593,185894],[1796454000000,59.584,60.444,59.479,59.865,382173],[1796457600000,59.864,60.07,59.136,59.393,131053],[1796461200000,59.394,59.41,57.54,58.104,316632],[1796464800000,58.137,58.6,55.26,57.191,1774646],[1796468400000,57.196,58.166,56.599,57.443,556945],[1796472000000,57.443,57.455,54.879,55.143,811401],[1796475600000,55.143,57.619,54.592,57.083,960090],[1796479200000,57.08,58.591,56.75,56.978,827515],[1796482800000,56.977,57.758,56.304,56.645,438872],[1796486400000,56.638,57.967,56.25,57.654,394746],[1796490000000,57.653,60.525,57.342,60.084,1020371],[1796493600000,60.101,60.229,58.455,59.328,619475],[1796497200000,59.316,59.562,57.941,59.406,338313],[1796500800000,59.403,60.132,59.041,59.05,291476],[1796504400000,59.059,60.461,59.013,60.007,221957],[1796508000000,60.006,60.524,58.784,58.829,304377],[1796511600000,58.809,59.2,58.247,58.846,212487],[1796515200000,58.842,59.729,58.682,59.015,156255],[1796518800000,59.014,59.637,58.8,59.206,203271],[1796522400000,59.205,60.873,58.895,60.366,260876],[1796526000000,60.363,61.671,60.15,60.924,494170],[1796529600000,60.924,61.607,60.748,60.764,217412],[1796533200000,60.776,61.033,59.071,59.168,218762],[1796536800000,59.168,59.428,58.751,58.771,184633],[1796540400000,58.794,60.651,58.788,60.52,210228],[1796544000000,60.515,60.671,60.009,60.243,82817],[1796547600000,60.244,61.56,60.01,61.49,182078],[1796551200000,61.49,62.469,61.344,62.369,278074],[1796554800000,62.364,62.5,61.723,62.247,209567]],"1d":[[1787875200000,84.641,85.188,78.348,80.942,11041442],[1787961600000,80.941,83.563,80.065,83.382,3941106],[1788048000000,83.38,84.155,79.017,79.992,4501330],[1788134400000,79.986,85.401,79.519,84.171,6787864],[1788220800000,84.171,84.599,80.56,82.737,5624374],[1788307200000,82.752,83.696,80.159,81.9,4434432],[1788393600000,81.9,88.199,81.06,87.486,7908658],[1788480000000,87.478,87.883,83.385,84.452,6265515],[1788566400000,84.451,86.174,83.667,85.428,1968244],[1788652800000,85.427,89.604,84.497,87.943,5187048],[1788739200000,87.956,88.308,84.639,85.176,3335338],[1788825600000,85.185,85.514,81.491,85.121,4904294],[1788912000000,85.121,87.037,82.33,83.516,6084118],[1788998400000,83.549,84.363,78.171,78.519,7738578],[1789084800000,78.519,83.767,78.138,79.391,7758760],[1789171200000,79.378,80.775,78.334,79.641,2192838],[1789257600000,79.638,79.644,76.593,77.26,3519259],[1789344000000,77.26,82.48,76.908,80.335,5517128],[1789430400000,80.332,80.555,75.15,76.91,6990503],[1789516800000,76.921,80.364,76.618,78.235,6571885],[1789603200000,78.231,85.253,78.059,85.124,6894562],[1789689600000,85.124,93.17,85.074,92.611,8104664],[1789776000000,92.614,94.599,91.007,92.218,4036945],[1789862400000,92.217,94.094,89.597,93.749,4142168],[1789948800000,93.748,96.153,92.0,94.143,7229041],[1790035200000,94.153,97.816,92.162,97.274,6068677],[1790121600000,97.279,97.999,91.95,94.092,7446788],[1790208000000,94.092,95.0,89.771,92.083,9355606],[1790294400000,92.081,94.367,90.247,92.353,4866386],[1790380800000,92.353,92.685,91.021,92.593,1763137],[1790467200000,92.593,93.999,91.018,91.718,2789192],[1790553600000,91.718,92.09,86.271,87.469,7045261],[1790640000000,87.47,89.038,84.759,86.026,5905158],[1790726400000,86.035,91.915,84.546,90.945,9037684],[1790812800000,90.926,91.1,86.384,87.632,5894690],[1790899200000,87.632,91.551,86.031,89.058,7304639],[1790985600000,89.058,89.99,87.687,89.28,2230259],[1791072000000,89.281,91.242,89.255,90.573,2084890],[1791158400000,90.565,95.339,89.9,94.231,6201525],[1791244800000,94.231,94.984,91.21,91.925,4337812],[1791331200000,91.914,92.2,87.031,88.464,6339250],[1791417600000,88.464,88.862,82.577,84.148,7633010],[1791504000000,84.154,86.5,83.32,84.144,3319365],[1791590400000,84.144,86.71,83.636,85.415,2523196],[1791676800000,85.415,87.233,84.588,86.648,2307417],[1791763200000,86.648,88.056,80.794,80.894,5809829],[1791849600000,80.895,83.29,79.388,81.518,5016850],[1791936000000,81.517,82.77,79.2,80.787,4797854],[1792022400000,80.788,82.57,77.44,81.683,7335981],[1792108800000,81.688,82.457,78.325,80.258,4078818],[1792195200000,80.255,80.371,77.071,77.937,2264356],[1792281600000,77.936,79.41,76.021,78.813,3397589],[1792368000000,78.814,80.356,77.524,79.169,3598437],[1792454400000,79.169,81.797,77.745,80.347,4882072],[1792540800000,80.332,82.472,80.053,80.577,5335923],[1792627200000,80.578,80.977,76.491,77.331,6391819],[1792713600000,77.331,78.829,76.111,77.013,3624695],[1792800000000,77.016,77.392,74.357,76.594,5465181],[1792886400000,76.596,77.475,75.118,76.222,2766018],[1792972800000,76.208,80.564,74.831,78.23,6672522],[1793059200000,78.224,81.809,77.05,81.202,3888044],[1793145600000,81.202,82.385,79.336,80.56,4053473],[1793232000000,80.565,97.11,78.086,88.957,29067067],[1793318400000,88.938,94.113,88.497,89.964,11833582],[1793404800000,89.965,90.172,86.236,87.932,6192361],[1793491200000,87.942,88.658,86.582,87.841,2575044],[1793577600000,87.841,89.024,82.785,84.007,8806396],[1793664000000,84.008,87.917,82.5,85.084,9073162],[1793750400000,85.086,88.8,81.0,83.78,12216901],[1793836800000,83.778,84.853,76.15,76.592,10706369],[1793923200000,76.595,79.365,76.478,78.489,4283742],[1794009600000,78.489,79.575,76.689,77.736,1982178],[1794096000000,77.736,78.05,73.657,74.443,3871276],[1794182400000,74.436,76.688,72.266,75.096,7431094],[1794268800000,75.07,75.278,70.25,72.225,6320202],[1794355200000,72.226,74.303,70.541,72.018,4298569],[1794441600000,72.016,72.77,69.406,72.682,5107386],[1794528000000,72.682,75.24,69.847,71.642,8259244],[1794614400000,71.644,71.859,59.702,64.269,18563817],[1794700800000,64.282,69.014,62.3,68.081,9535108],[1794787200000,68.081,71.042,64.788,69.732,11807943],[1794873600000,69.73,70.624,67.2,70.003,7356698],[1794960000000,70.003,70.019,64.986,66.891,6637781],[1795046400000,66.886,70.161,65.805,66.739,8703496],[1795132800000,66.739,67.331,59.705,60.969,11638220],[1795219200000,60.952,61.8,55.737,61.283,10248264],[1795305600000,61.284,63.258,59.44,63.041,3954683],[1795392000000,63.049,69.7,61.364,63.694,10577903],[1795478400000,63.694,64.463,59.111,59.868,8469798],[1795564800000,59.867,62.208,56.05,61.701,9595993],[1795651200000,61.7,63.525,59.385,62.253,5852351],[1795737600000,62.252,66.817,62.208,63.486,8384641],[1795824000000,63.484,64.711,61.863,62.713,3466375],[1795910400000,62.701,66.7,60.875,65.923,5789818],[1795996800000,65.92,68.14,63.507,68.049,8621387],[1796083200000,68.049,72.13,66.82,67.768,6928222],[1796169600000,67.758,68.14,64.117,64.158,5580713],[1796256000000,64.162,67.01,57.0,65.223,22079453],[1796342400000,65.246,66.068,57.69,61.583,13958449],[1796428800000,61.582,62.38,54.592,58.846,14259757],[1796515200000,58.842,62.5,58.682,62.247,2698141]],"asof":1796554800000}</script>
+<script type="application/json" id="partners">[{"n": "Perp City", "r": "intern + marketing consultant", "u": "https://x.com/perpdotcity"}, {"n": "Nova Markets", "r": "promo partnership", "u": "https://x.com/novadotmarkets"}, {"n": "Magic Markets", "r": "promo partnership \u00b7 Thumper extension", "u": "https://x.com/magicmarkets"}, {"n": "Vertical Prop", "r": "promo partnership", "u": null}, {"n": "Housebets", "r": "promo partnership", "u": "https://x.com/housebets"}, {"n": "Muse", "r": "promo partnership", "u": "https://x.com/Muse"}]</script>
+<script type="module" src="js/main.js?v=1796557500"></script>
 </body>
 </html>
