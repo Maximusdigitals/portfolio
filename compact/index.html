@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>void.hl · portfolio</title>
+<meta name="description" content="void.hl: hyperliquid trader, kol and growth partner, builder. worked with 20+ crypto teams.">
+<style>
+@font-face{font-family:'Bricolage';src:url('assets/fonts/bricolage.ttf') format('truetype');font-weight:200 800;font-display:swap}
+@font-face{font-family:'Inter';src:url('assets/fonts/inter.ttf') format('truetype');font-weight:100 900;font-display:swap}
+@font-face{font-family:'DM Mono';src:url('assets/fonts/dmmono.ttf') format('truetype');font-weight:500;font-display:swap}
+:root{--bg:#060608;--ink:#f4efe3;--mute:#a39d8d;--gold:#ffc52e;--gold-hi:#ffe08a;--gold-lo:#9a6b00;--line:rgba(255,197,46,.22)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#000}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px 16px}
+.mono{font-family:'DM Mono',monospace;letter-spacing:.14em;text-transform:uppercase}
+.gold{background:linear-gradient(135deg,var(--gold-hi),var(--gold) 45%,var(--gold-lo));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+.sheet{width:794px;max-width:100%;position:relative;overflow:hidden;border-radius:20px;
+  background:radial-gradient(620px 360px at 90% -8%,rgba(255,197,46,.17),transparent 60%),
+             radial-gradient(520px 360px at -10% 108%,rgba(255,197,46,.08),transparent 60%),var(--bg);
+  border:1px solid rgba(255,255,255,.06);padding:40px 46px 32px}
+.sheet:before{content:"";position:absolute;inset:14px;border:1px solid var(--line);border-radius:14px;pointer-events:none}
+
+header{display:flex;align-items:center;gap:22px;padding-bottom:22px;border-bottom:1px solid var(--line);position:relative}
+.pfp{width:92px;height:92px;border-radius:50%;padding:3px;background:conic-gradient(from 210deg,var(--gold-lo),var(--gold-hi),var(--gold),var(--gold-lo));flex:none}
+.pfp img{width:100%;height:100%;border-radius:50%;display:block;object-fit:cover;border:3px solid #060608}
+.kicker{font-size:11px;color:var(--gold);margin-bottom:6px}
+h1{font-family:'Bricolage';font-weight:800;font-size:56px;line-height:.92;letter-spacing:-.03em}
+.tag{font-family:'Bricolage';font-weight:500;font-size:18px;color:var(--mute);margin-top:8px}
+.tag b{color:var(--ink);font-weight:600}
+.hs{margin-left:auto;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.pill{border:1px solid var(--line);background:rgba(255,197,46,.06);border-radius:999px;padding:6px 13px;font-size:12.5px;white-space:nowrap}
+.pill b{color:var(--gold)}
+
+.intro{font-size:16px;line-height:1.5;color:#e9e3d4;margin:22px 0 4px}
+.intro b{color:var(--gold-hi);font-weight:600}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,.008));border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:18px 20px}
+.card.goldline{border-color:var(--line)}
+.sec{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.sec .n{font-family:'DM Mono';font-size:11px;color:var(--gold);letter-spacing:.16em}
+.sec h2{font-family:'Bricolage';font-weight:700;font-size:20px;letter-spacing:-.01em}
+.sec .rule{flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+
+ul.svc{list-style:none;display:flex;flex-direction:column;gap:11px}
+ul.svc li{display:grid;grid-template-columns:18px 1fr;gap:8px;font-size:14px;line-height:1.4;color:#d9d3c4}
+ul.svc li:before{content:"";width:7px;height:7px;margin-top:7px;background:var(--gold);transform:rotate(45deg);box-shadow:0 0 8px rgba(255,197,46,.6)}
+ul.svc b{color:var(--ink);font-weight:600}
+
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{border-radius:12px;padding:12px 13px 11px;background:linear-gradient(160deg,rgba(255,197,46,.14),rgba(255,197,46,.03));border:1px solid var(--line)}
+.stat .v{font-family:'Bricolage';font-weight:800;font-size:28px;line-height:1;letter-spacing:-.02em;color:var(--gold)}
+.stat .l{font-size:11.5px;color:#cfc8b7;margin-top:6px;line-height:1.35}
+
+.partners{margin-top:16px}
+.plist{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.p{display:flex;flex-direction:column;gap:3px;padding:10px 12px;border-radius:11px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.07);text-decoration:none;color:inherit;transition:border-color .2s,background .2s}
+a.p:hover{border-color:rgba(255,197,46,.5);background:rgba(255,197,46,.07)}
+.p b{font-family:'Bricolage';font-weight:700;font-size:15px}
+.p span{font-family:'DM Mono';font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.p.hl{background:rgba(255,197,46,.09);border-color:rgba(255,197,46,.38)}
+.p.hl span{color:var(--gold)}
+.also{margin-top:12px;font-size:12.5px;line-height:1.5;color:var(--mute)}
+.also b{color:#d9d3c4;font-weight:500}
+
+footer{margin-top:22px;display:flex;align-items:center;gap:12px;padding:12px 14px 12px 20px;border-radius:14px;border:1px solid var(--line);background:linear-gradient(90deg,rgba(255,197,46,.10),rgba(255,197,46,.02))}
+footer .c{font-family:'Bricolage';font-weight:700;font-size:18px}
+footer .c span{display:block;font-family:'Inter';font-weight:400;font-size:12px;color:var(--mute);margin-top:2px}
+.btns{margin-left:auto;display:flex;gap:8px}
+.btn{font-family:'DM Mono';font-size:12px;letter-spacing:.06em;text-decoration:none;border-radius:999px;padding:10px 16px;border:1px solid rgba(255,197,46,.45);color:var(--gold-hi);white-space:nowrap}
+.btn.solid{background:linear-gradient(135deg,var(--gold-hi),var(--gold));color:#120d00;border-color:transparent;font-weight:500}
+
+@media (max-width:640px){
+  body{padding:10px 8px;align-items:flex-start}
+  .sheet{padding:28px 20px 22px;border-radius:16px}
+  .sheet:before{inset:8px;border-radius:11px}
+  header{gap:14px;flex-wrap:wrap}
+  .pfp{width:70px;height:70px}
+  h1{font-size:42px}
+  .tag{font-size:15px}
+  .hs{margin-left:0;flex-direction:row;flex-wrap:wrap;align-items:flex-start;width:100%}
+  .intro{font-size:15px}
+  .two{grid-template-columns:1fr}
+  .plist{grid-template-columns:1fr 1fr}
+  footer{flex-direction:column;align-items:flex-start;padding:16px}
+  .btns{margin-left:0;flex-wrap:wrap}
+}
+@media (max-width:380px){.plist{grid-template-columns:1fr}}
+
+@page{size:794px 1010px;margin:0}
+@media print{
+  html,body{background:var(--bg)}
+  body{padding:0;display:block;min-height:0}
+  .sheet{width:794px;height:1010px;max-width:none;border-radius:0;border:0}
+  .noprint{display:none!important}
+}
+</style>
+</head>
+<body>
+<main class="sheet">
+  <header>
+    <div class="pfp"><img src="assets/pfp.jpg" alt="void.hl"></div>
+    <div>
+      <div class="kicker mono">growth · kol · marketing</div>
+      <h1>void<span class="gold">.hl</span></h1>
+      <div class="tag">trader · <b>kol</b> · builder</div>
+    </div>
+    <div class="hs">
+      <div class="pill"><b>3.5k</b> followers on x</div>
+      <div class="pill"><b>20+</b> crypto teams</div>
+      <div class="pill">hyperliquid native</div>
+    </div>
+  </header>
+
+  <p class="intro">a hyperliquid-native trader who <b>turns attention into users</b>. kol, growth and content for perp dexs, prop firms, trading apps and ai teams, written in the voice ct actually engages with.</p>
+
+  <div class="two">
+    <section class="card">
+      <div class="sec"><span class="n">01</span><h2>what i do</h2><span class="rule"></span></div>
+      <ul class="svc">
+        <li><span><b>kol content:</b> posts and threads that explain a product in a trader's words</span></li>
+        <li><span><b>growth:</b> community presence, launches and day-to-day engagement</span></li>
+        <li><span><b>kol calls:</b> coordinated pushes from a network of hl and ct callers</span></li>
+        <li><span><b>campaigns:</b> giveaways, wl drops, referral and code pushes</span></li>
+      </ul>
+    </section>
+    <section class="card">
+      <div class="sec"><span class="n">02</span><h2>proof</h2><span class="rule"></span></div>
+      <div class="proof">
+        <div class="stat"><div class="v">7.9k+</div><div class="l">views on my top hyperliquid post</div></div>
+        <div class="stat"><div class="v">5.6k+</div><div class="l">views on a paid alm community post</div></div>
+        <div class="stat"><div class="v">2.9k+</div><div class="l">views on an upscale giveaway i ran</div></div>
+        <div class="stat"><div class="v">10+</div><div class="l">giveaways and wl drops hosted</div></div>
+      </div>
+    </section>
+  </div>
+
+  <section class="card goldline partners">
+    <div class="sec"><span class="n">03</span><h2>worked with</h2><span class="rule"></span></div>
+    <div class="plist">
+      <a class="p hl" href="https://x.com/perpdotcity" target="_blank" rel="noopener"><b>Perp City</b><span>intern + marketing</span></a>
+      <a class="p hl" href="https://x.com/Velvet_Capital" target="_blank" rel="noopener"><b>Velvet</b><span>kol partnership</span></a>
+      <a class="p hl" href="https://x.com/ValantisLabs" target="_blank" rel="noopener"><b>Valantis</b><span>kol partnership</span></a>
+      <a class="p hl" href="https://x.com/novadotmarkets" target="_blank" rel="noopener"><b>Nova Markets</b><span>promo partnership</span></a>
+      <a class="p hl" href="https://x.com/equatormarkets" target="_blank" rel="noopener"><b>Equator Markets</b><span>paid partnership</span></a>
+      <div class="p hl"><b>Vanta Trading</b><span>affiliate partnership</span></div>
+      <div class="p"><b>Vertical Prop</b><span>promo partnership</span></div>
+      <a class="p" href="https://x.com/ProprXYZ" target="_blank" rel="noopener"><b>Propr</b><span>founding affiliate</span></a>
+      <a class="p" href="https://x.com/magicmarkets" target="_blank" rel="noopener"><b>Magic Markets</b><span>promo partnership</span></a>
+      <a class="p" href="https://x.com/housebets" target="_blank" rel="noopener"><b>Housebets</b><span>promo partnership</span></a>
+      <a class="p" href="https://x.com/Muse" target="_blank" rel="noopener"><b>Muse</b><span>promo partnership</span></a>
+      <a class="p" href="https://x.com/Crypto_Retardio" target="_blank" rel="noopener"><b>ALM</b><span>community kol partner</span></a>
+    </div>
+    <p class="also">also <b>upscale · bungee · bitdelta · probly · futuur · dreamcash · pear protocol · size · elysium · + more</b></p>
+  </section>
+
+  <footer>
+    <div class="c">let's grow your project.<span>open to kol, growth and marketing roles</span></div>
+    <div class="btns">
+      <a class="btn solid" href="https://x.com/voidHL" target="_blank" rel="noopener">dm @voidHL</a>
+      <a class="btn" href="https://maximusdigitals.github.io/portfolio/" target="_blank" rel="noopener">full portfolio</a>
+      <a class="btn noprint" href="void-portfolio-compact.pdf" download>download pdf</a>
+    </div>
+  </footer>
+</main>
+</body>
+</html>
