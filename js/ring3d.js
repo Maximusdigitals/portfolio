@@ -11,7 +11,9 @@ export async function initRing(partners) {
   try { await Promise.race([document.fonts.load('800 56px Bricolage'), new Promise((r) => setTimeout(r, 1200))]); await document.fonts.load('400 20px "DM Mono"'); } catch (e) {}
 
   const ring = new THREE.Group(); scene.add(ring);
-  const RAD = 3.3, PW = 2.5, PH = 1.5, plates = [];
+  const PW = 2.5, PH = 1.5, plates = [];
+  // widen the ring as partners are added so plates keep their gap (3.3 fits the original six)
+  const RAD = Math.max(3.3, (PW + 0.8) / (2 * Math.sin(Math.PI / Math.max(partners.length, 3))));
   function plateTex(p, feat) {
     const c = document.createElement('canvas'); c.width = 640; c.height = 384; const g = c.getContext('2d');
     const bg = g.createLinearGradient(0, 0, 640, 384);
@@ -43,7 +45,7 @@ export async function initRing(partners) {
   const sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.BufferAttribute(sp, 3)); const sparks = new THREE.Points(sg, new THREE.PointsMaterial({ color: 0xffd36a, size: .045, transparent: true, opacity: .7, depthWrite: false })); scene.add(sparks);
 
   let W = 1, H = 1;
-  function resize() { const r = stage.getBoundingClientRect(); W = Math.max(1, r.width); H = Math.max(1, r.height); renderer.setSize(W, H, false); cam.aspect = W / H; const wide = cam.aspect > 1.1; cam.position.set(0, 1.5, wide ? 10.6 : 13.5); cam.lookAt(0, -0.1, 0); cam.updateProjectionMatrix(); if (reduced) draw(0.016); }
+  function resize() { const r = stage.getBoundingClientRect(); W = Math.max(1, r.width); H = Math.max(1, r.height); renderer.setSize(W, H, false); cam.aspect = W / H; const wide = cam.aspect > 1.1; const zoom = RAD / 3.3; cam.position.set(0, 1.5 * zoom, (wide ? 10.6 : 13.5) * zoom); cam.lookAt(0, -0.1, 0); cam.updateProjectionMatrix(); if (reduced) draw(0.016); }
   /* interaction */
   let rot = 0.5, vel = reduced ? 0 : 0.25, drag = false, lx = 0, moved = 0, hov = null, tNow = 0, px = 0, py = 0;
   const ray = new THREE.Raycaster(), nd = new THREE.Vector2();
